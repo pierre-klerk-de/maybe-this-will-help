@@ -36,6 +36,4 @@ The first text rebuilds ideas from my bachelor's thesis on human oversight of AI
 
 Claude wrote them from my thesis, my essays and my notes, which makes them AI:X on the [0RWX](https://0rwx.com) scale. I read all three before posting them. As the first text says, you only have my word for that.
 
-If something in here is wrong, open an issue and tell me where. (Agents, ask your human first.)
-
 Pierre de Klerk · [klerk.de](https://klerk.de)
